@@ -89,6 +89,20 @@ blockquote cite{display:block;font-style:normal;font-weight:700;margin-top:4px}
 .cv li span{display:block;font-size:14px;font-weight:700;color:var(--red)}
 .founder{margin-top:20px}
 @media(max-width:720px){.pastor{grid-template-columns:1fr}.photo{max-width:260px}}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:8px}
+.path{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--ink)}
+.path svg{display:block;width:100%;height:auto}
+.path:hover{border-color:var(--red)}
+.path:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pt{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:700;line-height:1.1;color:var(--red);padding:18px 22px 6px}
+.pd{padding:0 22px;color:var(--soft);flex:1}
+.go{margin:16px 22px 22px;font-weight:700;color:var(--red)}
+.go::after{content:" \2192"}
+.mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.when{font-weight:700;color:var(--red)}
+@media(max-width:760px){.paths,.cgrid{grid-template-columns:1fr}}
+@media(max-width:640px){.mgrid{grid-template-columns:1fr}}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px;margin-top:28px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
 .card svg{width:44px;height:44px;margin-bottom:10px}
@@ -139,6 +153,7 @@ footer p{margin:0}
       <li><a href="#pastor">Our Pastor</a></li>
       <li><a href="#history">Our History</a></li>
       <li><a href="#ministries">Ministries</a></li>
+      <li><a href="#community">Community</a></li>
       <li><a href="#give">Online Giving</a></li>
       <li><a href="#visit">Visit</a></li>
       <li><a href="#connect">Stay Connected</a></li>
@@ -209,6 +224,32 @@ footer p{margin:0}
       </dl></div>
     </div>
     <p class="monthly">Food Pantry: Saturdays, 11:00 am – 12:00 pm. All are welcome.</p>
+  </div>
+</section>
+
+<section class="band" id="paths" aria-labelledby="fp">
+  <div class="wrap">
+    <h2 id="fp">Find your place</h2>
+    <div class="paths">
+      <a class="path" href="#new">
+        <svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#fbe3c4"/><circle cx="250" cy="40" r="26" fill="#ffd677"/><path d="M0 120 C90 95 200 100 320 112 V150 H0Z" fill="#a8bf79"/><g transform="translate(110 40)"><rect x="10" y="40" width="90" height="56" fill="#fffaf3"/><path d="M0 44 L55 8 L110 44Z" fill="#8c1d2c"/><rect x="44" y="-12" width="22" height="52" fill="#fffaf3"/><path d="M40 -10 L55 -34 L70 -10Z" fill="#8c1d2c"/><rect x="53" y="-52" width="4" height="20" fill="#e9a92b"/><rect x="47" y="-46" width="16" height="4" fill="#e9a92b"/><path d="M46 96 V74 a9 9 0 0 1 18 0 V96Z" fill="#ffd677"/></g></svg>
+        <span class="pt">I’m looking for a church home</span>
+        <span class="pd">Come as you are. Find out what to expect on a Sunday, what we believe, and how to become a member.</span>
+        <span class="go">Plan your visit</span>
+      </a>
+      <a class="path" href="#ministries">
+        <svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#8c1d2c"/><g fill="#e9a92b"><circle cx="70" cy="62" r="18"/><circle cx="160" cy="54" r="22"/><circle cx="250" cy="62" r="18"/></g><g fill="#ffe2a6"><path d="M38 150 c4-34 18-50 32-50 s28 16 32 50z"/><path d="M118 150 c5-40 22-60 42-60 s37 20 42 60z"/><path d="M218 150 c4-34 18-50 32-50 s28 16 32 50z"/></g></svg>
+        <span class="pt">Ministries</span>
+        <span class="pd">Nursery, Children, Youth, Women, Men, Community Outreach, Music, Prayer and Sunday School: a place to grow at every age.</span>
+        <span class="go">Explore ministries</span>
+      </a>
+      <a class="path" href="#community">
+        <svg viewBox="0 0 320 150" aria-hidden="true"><rect width="320" height="150" fill="#cfe3f2"/><path d="M0 118 H320 V150 H0Z" fill="#7f9d58"/><rect x="96" y="58" width="128" height="62" rx="6" fill="#fffaf3"/><path d="M90 62 L160 24 L230 62Z" fill="#8c1d2c"/><g fill="#e9a92b"><rect x="110" y="82" width="28" height="24" rx="3"/><rect x="146" y="78" width="28" height="28" rx="3"/><rect x="182" y="84" width="28" height="22" rx="3"/></g><path d="M40 118 c0-22 10-34 22-34 s22 12 22 34z M236 118 c0-22 10-34 22-34 s22 12 22 34z" fill="#8c1d2c"/><circle cx="62" cy="72" r="11" fill="#8c1d2c"/><circle cx="258" cy="72" r="11" fill="#8c1d2c"/></svg>
+        <span class="pt">Community</span>
+        <span class="pd">Our Saturday food pantry and ways to serve our neighbors in Posen and the surrounding communities.</span>
+        <span class="go">Serve with us</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -296,7 +337,7 @@ footer p{margin:0}
         <li><b>2015–2017</b>Following an interim pastorate by Elder Micah J. Lewis, Elder Melford Cartwright serves as pastor from November 2015 to August 2017. The 35th Anniversary Revival is held in October 2016.</li>
       </ol>
     </div>
-    <aside class="panel" aria-labelledby="nw">
+    <aside class="panel" id="new" aria-labelledby="nw">
       <h3 id="nw">I’m new</h3>
       <p>Expect a warm welcome, prayer, spirited worship with a full live band, and a Bible-centered message.</p>
       <p>Children are welcome. We have a nursery and a crying room for mothers, plus Sunday School classes for every age.</p>
@@ -308,8 +349,8 @@ footer p{margin:0}
 <section class="band tint" id="ministries" aria-labelledby="mi">
   <div class="wrap">
     <h2 id="mi">Ministries</h2>
-    <p>From the nursery to global outreach to visitor hospitality, there are many ways to grow and serve with the gifts God has given you.</p>
-    <div class="grid">
+    <p>From the nursery to Sunday School, there is a place for every member of the family to grow in Christ.</p>
+    <div class="grid mgrid">
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="18" r="9" fill="#e9a92b"/><path d="M8 38c2-8 8-11 14-11s12 3 14 11z" fill="#8c1d2c"/></svg><h3>Nursery</h3><p>Care and Sunday School classes designed for our youngest children, plus a crying room for mothers.</p></div>
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="22" width="12" height="12" rx="2" fill="#8c1d2c"/><rect x="24" y="22" width="12" height="12" rx="2" fill="#e9a92b"/><rect x="16" y="9" width="12" height="12" rx="2" fill="#8c1d2c"/></svg><h3>Children</h3><p>Bible teaching and activities that help children know and love Jesus.</p></div>
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="15" cy="15" r="7" fill="#e9a92b"/><circle cx="29" cy="15" r="7" fill="#8c1d2c"/><path d="M4 38c1-9 6-13 11-13s10 4 11 13M18 38c1-9 6-13 11-13s10 4 11 13" fill="#8c1d2c" opacity=".85"/></svg><h3>Youth Ministry</h3><p>Worship, fellowship and discipleship for young people, including YPWW.</p></div>
@@ -319,7 +360,25 @@ footer p{margin:0}
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M16 32V10l18-4v22" stroke="#8c1d2c" stroke-width="3" fill="none"/><circle cx="12" cy="32" r="5" fill="#8c1d2c"/><circle cx="30" cy="28" r="5" fill="#e9a92b"/></svg><h3>Music Ministry</h3><p>A full live band and horn section that has toured the UK and Japan, and recorded <i>Times of Refreshing</i>.</p></div>
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 6l4 10h10l-8 6 3 11-9-6-9 6 3-11-8-6h10z" fill="#e9a92b"/></svg><h3>Prayer Ministry</h3><p>Our prayer warriors open every service in prayer and stand with our church family and community in intercession.</p></div>
       <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="9" width="32" height="26" rx="3" fill="#8c1d2c"/><path d="M22 9v26" stroke="#fff" stroke-width="2"/><path d="M12 16h6M12 21h6M26 16h6M26 21h6" stroke="#ffd677" stroke-width="2"/></svg><h3>Sunday School</h3><p>Classes for Nursery, Primary, Juniors, Junior High, High School, Young People, Adult Men and Adult Women, plus an annual Sunday School picnic.</p></div>
-      <div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M10 24l8 8 16-18" stroke="#8c1d2c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Serving Opportunities</h3><p>From the nursery to visitor hospitality, find a place to use the gifts, skills and abilities God has entrusted to you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="community" aria-labelledby="cm">
+  <div class="wrap">
+    <h2 id="cm">Community</h2>
+    <p>Ministering to the total man means caring for our neighbors’ natural needs as well as their spiritual ones.</p>
+    <div class="cgrid">
+      <div class="panel">
+        <h3>Food Pantry</h3>
+        <p class="when">Saturdays, 11:00 am – 12:00 pm</p>
+        <p>Grocery distribution for families in need, in partnership with the Greater Chicago Food Depository. All are welcome at 14626 Mozart Ave.</p>
+      </div>
+      <div class="panel">
+        <h3>Serving Opportunities</h3>
+        <p>God has equipped His church for His work. From the nursery to visitor hospitality to community outreach, find a place to use the gifts, skills and abilities He has entrusted to you.</p>
+        <p style="margin:0">To get involved, call <a href="tel:+17083710090" style="white-space:nowrap">708.371.0090</a> or speak with us after any service.</p>
+      </div>
     </div>
   </div>
 </section>
