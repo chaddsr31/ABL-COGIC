@@ -12,21 +12,38 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav class="top" aria-label="Main">
+<div class="infobar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="abl-icon.png" alt="" width="44" height="44"><span>Abounding Life<small>Church of God in Christ · Posen, IL</small></span></a>
-    <ul>
+    <p class="it"><span>Sunday School 9:30 am</span> · <span>Sunday Worship 11:00 am</span> · <span>Friday Service 7:00 pm</span></p>
+    <p class="it"><span class="addr">14626 Mozart Ave, Posen, IL ·</span> <a href="tel:+17083710090">708.371.0090</a></p>
+  </div>
+</div>
+<nav class="top" id="topnav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="abl-icon.png" alt="" width="56" height="56"><span>Abounding Life<small>Church of God in Christ · Posen, IL</small></span></a>
+    <a class="give-btn" href="index.html#give">Give online</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"><b></b><b></b><b></b></i>Menu</button>
+    <ul id="menu">
       <li><a href="index.html#worship">Service Times</a></li>
       <li><a href="church-home.html">I’m New</a></li>
       <li><a href="index.html#about">About Us</a></li>
       <li><a href="index.html#pastor">Our Pastor</a></li>
       <li><a href="ministries.html">Ministries</a></li>
       <li><a href="community.html" aria-current="page">Community</a></li>
-      <li><a href="index.html#give">Online Giving</a></li>
       <li><a href="index.html#connect">Stay Connected</a></li>
+      <li class="mgive"><a href="index.html#give">Give online</a></li>
     </ul>
   </div>
 </nav>
+<script>
+{
+  const n = document.getElementById('topnav'), b = n.querySelector('.menu-btn');
+  const set = o => { n.classList.toggle('open', o); b.setAttribute('aria-expanded', o); };
+  b.addEventListener('click', () => set(!n.classList.contains('open')));
+  n.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+}
+</script>
 <header class="page-hero">
   <svg class="deco" viewBox="0 0 240 200" aria-hidden="true"><g fill="#fff"><path d="M120 180s-80-46-80-104a46 46 0 0 1 80-30 46 46 0 0 1 80 30c0 58-80 104-80 104z"/></g></svg>
   <div class="wrap">
@@ -81,14 +98,16 @@
     </div>
     <div class="links">
       <a class="watch" href="https://www.youtube.com/c/aboundinglifecogic">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#8c1d2c"/><path d="M26 20l20 12-20 12z" fill="#ffe2a6"/></svg>
+        <span class="ico yt" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
         <span><strong>Watch on YouTube</strong>youtube.com/c/aboundinglifecogic</span>
       </a>
       <a class="watch" href="https://www.facebook.com/AboundingLifeCogic/">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e9a92b"/><circle cx="24" cy="26" r="6" fill="#8c1d2c"/><circle cx="40" cy="26" r="6" fill="#8c1d2c"/><path d="M14 46c1-7 5-10 10-10s9 3 10 10M30 46c1-7 5-10 10-10s9 3 10 10" fill="#8c1d2c"/></svg>
+        <span class="ico fb" aria-hidden="true"><i class="fa-brands fa-facebook"></i></span>
         <span><strong>Follow us on Facebook</strong>facebook.com/AboundingLifeCogic</span>
       </a>
     </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
   </div>
 </section>
 
