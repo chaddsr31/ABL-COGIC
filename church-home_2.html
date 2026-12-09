@@ -12,21 +12,38 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<nav class="top" aria-label="Main">
+<div class="infobar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="abl-icon.png" alt="" width="44" height="44"><span>Abounding Life<small>Church of God in Christ · Posen, IL</small></span></a>
-    <ul>
+    <p class="it"><span>Sunday School 9:30 am</span> · <span>Sunday Worship 11:00 am</span> · <span>Friday Service 7:00 pm</span></p>
+    <p class="it"><span class="addr">14626 Mozart Ave, Posen, IL ·</span> <a href="tel:+17083710090">708.371.0090</a></p>
+  </div>
+</div>
+<nav class="top" id="topnav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="abl-icon.png" alt="" width="56" height="56"><span>Abounding Life<small>Church of God in Christ · Posen, IL</small></span></a>
+    <a class="give-btn" href="index.html#give">Give online</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"><b></b><b></b><b></b></i>Menu</button>
+    <ul id="menu">
       <li><a href="index.html#worship">Service Times</a></li>
       <li><a href="church-home.html" aria-current="page">I’m New</a></li>
       <li><a href="index.html#about">About Us</a></li>
       <li><a href="index.html#pastor">Our Pastor</a></li>
       <li><a href="ministries.html">Ministries</a></li>
       <li><a href="community.html">Community</a></li>
-      <li><a href="index.html#give">Online Giving</a></li>
       <li><a href="index.html#connect">Stay Connected</a></li>
+      <li class="mgive"><a href="index.html#give">Give online</a></li>
     </ul>
   </div>
 </nav>
+<script>
+{
+  const n = document.getElementById('topnav'), b = n.querySelector('.menu-btn');
+  const set = o => { n.classList.toggle('open', o); b.setAttribute('aria-expanded', o); };
+  b.addEventListener('click', () => set(!n.classList.contains('open')));
+  n.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+}
+</script>
 <header class="page-hero">
   <svg class="deco" viewBox="0 0 240 200" aria-hidden="true"><g fill="#fff"><rect x="40" y="110" width="160" height="90"/><path d="M20 116 L120 50 L220 116Z"/><rect x="100" y="20" width="40" height="96"/><path d="M94 24 L120 -10 L146 24Z"/></g></svg>
   <div class="wrap">
