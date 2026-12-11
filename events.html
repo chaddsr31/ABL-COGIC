@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upcoming Events · Abounding Life COGIC</title>
+<link rel="icon" href="abl-icon.png">
+<meta name="description" content="Upcoming events, services and activities at Abounding Life COGIC in Posen, IL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="infobar">
+  <div class="wrap">
+    <p class="it"><span>Sunday School 9:30 am</span> · <span>Sunday Worship 11:00 am</span> · <span>Friday Service 7:00 pm</span></p>
+    <p class="it"><span class="addr">14626 Mozart Ave, Posen, IL ·</span> <a href="tel:+17083710090">708.371.0090</a></p>
+  </div>
+</div>
+<nav class="top" id="topnav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="abl-icon.png" alt="" width="56" height="56"><span>Abounding Life<small>Church of God in Christ · Posen, IL</small></span></a>
+    <a class="give-btn" href="index.html#give">Give online</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"><b></b><b></b><b></b></i>Menu</button>
+    <ul id="menu">
+      <li><a href="index.html#worship">Service Times</a></li>
+      <li><a href="church-home.html">I’m New</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+      <li><a href="index.html#pastor">Our Pastor</a></li>
+      <li><a href="ministries.html">Ministries</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="events.html" aria-current="page">Upcoming Events</a></li>
+      <li><a href="index.html#connect">Stay Connected</a></li>
+      <li class="mgive"><a href="index.html#give">Give online</a></li>
+    </ul>
+  </div>
+</nav>
+<script>
+{
+  const n = document.getElementById('topnav'), b = n.querySelector('.menu-btn');
+  const set = o => { n.classList.toggle('open', o); b.setAttribute('aria-expanded', o); };
+  b.addEventListener('click', () => set(!n.classList.contains('open')));
+  n.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+}
+</script>
+<header class="page-hero">
+  <svg class="deco" viewBox="0 0 240 200" aria-hidden="true"><g fill="#fff"><rect x="40" y="40" width="160" height="140" rx="14"/><rect x="40" y="40" width="160" height="34" rx="14" fill="#ffd677"/><rect x="72" y="22" width="12" height="34" rx="6"/><rect x="156" y="22" width="12" height="34" rx="6"/></g></svg>
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / Upcoming Events</div>
+    <h1>Upcoming Events</h1>
+    <p>Services, fellowship and special events at Abounding Life. Use the arrows on the calendar to see the next month.</p>
+  </div>
+</header>
+
+<section class="band" id="calendar" aria-labelledby="cal">
+  <div class="wrap">
+    <h2 id="cal">Church calendar</h2>
+    <div class="cal-frame">
+      <iframe src="https://calendar.google.com/calendar/embed?src=aboundinglifecogic%40gmail.com&amp;ctz=America%2FChicago&amp;mode=MONTH&amp;dates=20261201%2F20261231&amp;showTitle=0&amp;showPrint=0&amp;showCalendars=0&amp;showTz=0&amp;wkst=1" title="Abounding Life COGIC events calendar" loading="lazy"></iframe>
+    </div>
+    <p class="cal-note">Weekly: Sunday School 9:30 am · Sunday Worship 11:00 am · Friday Service 7:00 pm · Food Pantry Saturdays 9:00 am – 11:00 am.</p>
+  </div>
+</section>
+
+<section class="band connect" id="connect" aria-labelledby="sc">
+  <div class="wrap">
+    <div>
+      <h2 id="sc">Stay connected</h2>
+      <p>Can’t make it in person? Watch services, messages and special events on our YouTube channel, and follow us on Facebook for church news and announcements.</p>
+    </div>
+    <div class="links">
+      <a class="watch" href="https://www.youtube.com/c/aboundinglifecogic">
+        <span class="ico yt" aria-hidden="true"><i class="fa-brands fa-youtube"></i></span>
+        <span><strong>Watch on YouTube</strong>youtube.com/c/aboundinglifecogic</span>
+      </a>
+      <a class="watch" href="https://www.facebook.com/AboundingLifeCogic/">
+        <span class="ico fb" aria-hidden="true"><i class="fa-brands fa-facebook"></i></span>
+        <span><strong>Follow us on Facebook</strong>facebook.com/AboundingLifeCogic</span>
+      </a>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><h3>Abounding Life COGIC</h3><p>Family, fellowship and contemporary worship in Posen, Illinois, since 1981.</p></div>
+    <div><h3>Service times</h3><p>Sunday School 9:30 am<br>Sunday Worship 11:00 am<br>Friday Service 7:00 pm</p></div>
+    <div><h3>Get in touch</h3><p>14626 Mozart Ave<br>Posen, IL 60469<br><a href="tel:+17083710090">708.371.0090</a><br><a href="https://www.youtube.com/c/aboundinglifecogic">YouTube</a> · <a href="https://www.facebook.com/AboundingLifeCogic/">Facebook</a></p></div>
+  </div>
+  <div class="wrap fine">© <span id="yr">2026</span> Abounding Life Church of God in Christ · First Jurisdiction–Illinois · <a href="https://www.cogic.org">Church Of God In Christ, Inc.</a></div>
+</footer>
+<script>
+{ document.getElementById('yr').textContent = new Date().getFullYear(); }
+</script>
+</body>
+</html>
