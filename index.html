@@ -77,11 +77,24 @@
   </div>
 </header>
 
-<a class="ribbon" href="events.html">
+<div class="ribbon">
   <span class="rb-tag">Upcoming Events</span>
   <span class="rb-text">See what’s happening at Abounding Life this month</span>
-  <span class="rb-go" aria-hidden="true">View calendar →</span>
-</a>
+  <details class="rb-menu">
+    <summary>Events menu <span aria-hidden="true">▾</span></summary>
+    <ul>
+      <li><a href="events.html">View the church calendar</a></li>
+      <li><a href="submit-event.html">Submit an event for Abounding Life COGIC</a></li>
+    </ul>
+  </details>
+</div>
+<script>
+{
+  const m = document.querySelector('.rb-menu');
+  document.addEventListener('click', e => { if (m.open && !m.contains(e.target)) m.open = false; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') m.open = false; });
+}
+</script>
 <section class="band times" id="worship" aria-labelledby="wt">
   <div class="wrap">
     <h2 id="wt">Service times</h2>
