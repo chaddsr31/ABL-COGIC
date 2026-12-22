@@ -216,10 +216,11 @@ nav.top ul a[aria-current=page]{text-decoration:underline;text-underline-offset:
 .rb-menu summary::-webkit-details-marker{display:none}
 .rb-menu summary:focus-visible{outline:3px solid #5e0f1c;outline-offset:2px}
 .rb-menu[open] summary span{display:inline-block;transform:rotate(180deg)}
-.rb-menu ul{position:absolute;right:0;top:calc(100% + 8px);z-index:15;list-style:none;margin:0;padding:6px;min-width:290px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 28px rgba(40,5,12,.25)}
+.rb-menu ul{position:absolute;left:0;top:calc(100% + 8px);z-index:15;list-style:none;margin:0;padding:6px;min-width:290px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 28px rgba(40,5,12,.25)}
 .rb-menu ul a{display:block;padding:12px 14px;border-radius:8px;color:var(--red);text-decoration:none;font-weight:700}
 .rb-menu ul a:hover,.rb-menu ul a:focus-visible{background:var(--panel);outline:none}
-@media(max-width:600px){.rb-menu ul{left:0;right:auto;min-width:min(290px,90vw)}}
+@media(min-width:780px){.rb-menu ul{left:auto;right:0}}
+@media(max-width:600px){.rb-menu ul{min-width:min(290px,90vw)}}
 .sheet-frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);box-shadow:0 0 0 6px var(--gold);margin:20px 0 28px}
 .sheet-frame iframe{display:block;width:100%;height:clamp(640px,85vh,1100px);border:0;background:#fff}
 .sheet-soon{padding:28px}
